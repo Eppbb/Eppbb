@@ -21,11 +21,6 @@
   <img src="./assets/git.svg" height="32" alt="Git" />
   <img src="./assets/github.svg" height="32" alt="GitHub" />
 
-  <h3>Featured project</h3>
-
-  <a href="https://github.com/Eppbb/PlDownloader-"><strong>PlDownloader</strong></a>
-  <p>An open-source download manager for Windows 11.</p>
-
   <img src="./assets/divider.svg" width="540" alt="" />
 
   <h3>GitHub activity</h3>
