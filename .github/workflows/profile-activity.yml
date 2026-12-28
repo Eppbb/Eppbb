@@ -1,0 +1,58 @@
+name: Update profile activity
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/profile-activity.yml"
+      - "scripts/generate_stats.py"
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity-main
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          ref: main
+
+      - name: Generate public GitHub statistics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: python3 scripts/generate_stats.py
+
+      - name: Generate Golden Age contribution snake
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=%23d7b16d&color_dots=%2321272e,%23413c27,%23685a35,%23a88b4d,%23d7b16d
+            assets/snake-light.svg?palette=github-light&color_snake=%236b4c23&color_dots=%23ebedf0,%23e8dfc1,%23b9b883,%23808747,%2353632e
+
+      - name: Commit only the generated images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-dark.svg assets/stats-light.svg assets/snake-dark.svg assets/snake-light.svg
+          if git diff --cached --quiet; then
+            echo "Profile assets already up to date."
+          else
+            git commit -m "chore: update profile activity"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

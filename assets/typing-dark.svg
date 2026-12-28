@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="49" viewBox="0 0 540 49" role="img">
+  <title>Nico / Eppbb · Coding &amp; creating · Welcome to my profile</title>
+  <style>
+    text{font:600 25px ui-monospace,SFMono-Regular,Consolas,monospace;fill:#d7b16d}
+    
+    .line{opacity:0}
+    .one{opacity:1;animation:appear1 12s step-end infinite}
+    .two{animation:appear2 12s step-end infinite}
+    .three{animation:appear3 12s step-end infinite}
+    .clip{width:var(--reveal);animation:type 4s steps(var(--letters),end) infinite}
+    @keyframes appear1{0%{opacity:1}33.333%{opacity:0}100%{opacity:0}}
+    @keyframes appear2{0%{opacity:0}33.333%{opacity:1}66.666%{opacity:0}100%{opacity:0}}
+    @keyframes appear3{0%{opacity:0}66.666%{opacity:1}100%{opacity:0}}
+    @keyframes type{0%{width:0}45%{width:var(--reveal)}85%{width:var(--reveal)}100%{width:0}}
+    @media(prefers-reduced-motion:reduce){.one{animation:none;opacity:1}.two,.three{animation:none;opacity:0}.clip{animation:none;width:var(--reveal)}}
+  </style>
+  <defs>
+    <clipPath id="a"><rect class="clip" style="--reveal:190px;--letters:12" x="175" y="0" width="190" height="49"/></clipPath>
+    <clipPath id="b"><rect class="clip" style="--reveal:271px;--letters:17" x="134.5" y="0" width="271" height="49"/></clipPath>
+    <clipPath id="c"><rect class="clip" style="--reveal:335px;--letters:21" x="102.5" y="0" width="335" height="49"/></clipPath>
+  </defs>
+  <g text-anchor="middle" dominant-baseline="middle">
+    <g class="line one"><text x="270" y="25" clip-path="url(#a)">Nico / Eppbb</text></g>
+    <g class="line two"><text x="270" y="25" clip-path="url(#b)">Coding &amp; creating</text></g>
+    <g class="line three"><text x="270" y="25" clip-path="url(#c)">Welcome to my profile</text></g>
+  </g>
+</svg>

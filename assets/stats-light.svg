@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="170" viewBox="0 0 720 170" role="img">
+<title>Public GitHub statistics and languages</title>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<rect x="1" y="1" width="351" height="168" rx="8" fill="#fcfaf5" stroke="#ded7c7"/>
+<rect x="365" y="1" width="354" height="168" rx="8" fill="#fcfaf5" stroke="#ded7c7"/>
+<text x="18" y="30" fill="#75501f" font-size="17" font-weight="650" text-anchor="start">GitHub stats</text>
+<text x="18" y="59" fill="#222a32" font-size="14" font-weight="400" text-anchor="start">Public repositories</text>
+<text x="335" y="59" fill="#222a32" font-size="14" font-weight="650" text-anchor="end">2</text>
+<text x="18" y="85" fill="#222a32" font-size="14" font-weight="400" text-anchor="start">Public stars</text>
+<text x="335" y="85" fill="#222a32" font-size="14" font-weight="650" text-anchor="end">—</text>
+<text x="18" y="111" fill="#222a32" font-size="14" font-weight="400" text-anchor="start">Followers</text>
+<text x="335" y="111" fill="#222a32" font-size="14" font-weight="650" text-anchor="end">—</text>
+<text x="18" y="149" fill="#59616b" font-size="11" font-weight="400" text-anchor="start">Public activity only</text>
+<text x="383" y="30" fill="#75501f" font-size="17" font-weight="650" text-anchor="start">Top languages</text>
+<text x="383" y="66" fill="#59616b" font-size="13" font-weight="400" text-anchor="start">Awaiting language breakdown</text>
+<text x="383" y="91" fill="#222a32" font-size="14" font-weight="600" text-anchor="start">C# · PlDownloader</text>
+<text x="383" y="149" fill="#59616b" font-size="10" font-weight="400" text-anchor="start">Generated from public repositories</text>
+</g>
+</svg>
