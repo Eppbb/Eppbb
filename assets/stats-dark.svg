@@ -7,13 +7,20 @@
 <text x="18" y="59" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start">Public repositories</text>
 <text x="335" y="59" fill="#e6edf3" font-size="14" font-weight="650" text-anchor="end">2</text>
 <text x="18" y="85" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start">Public stars</text>
-<text x="335" y="85" fill="#e6edf3" font-size="14" font-weight="650" text-anchor="end">—</text>
+<text x="335" y="85" fill="#e6edf3" font-size="14" font-weight="650" text-anchor="end">1</text>
 <text x="18" y="111" fill="#e6edf3" font-size="14" font-weight="400" text-anchor="start">Followers</text>
-<text x="335" y="111" fill="#e6edf3" font-size="14" font-weight="650" text-anchor="end">—</text>
+<text x="335" y="111" fill="#e6edf3" font-size="14" font-weight="650" text-anchor="end">0</text>
 <text x="18" y="149" fill="#9ba5b1" font-size="11" font-weight="400" text-anchor="start">Public activity only</text>
 <text x="383" y="30" fill="#d7b16d" font-size="17" font-weight="650" text-anchor="start">Top languages</text>
-<text x="383" y="66" fill="#9ba5b1" font-size="13" font-weight="400" text-anchor="start">Awaiting language breakdown</text>
-<text x="383" y="91" fill="#e6edf3" font-size="14" font-weight="600" text-anchor="start">C# · PlDownloader</text>
-<text x="383" y="149" fill="#9ba5b1" font-size="10" font-weight="400" text-anchor="start">Generated from public repositories</text>
+<rect x="383" y="46" width="317" height="8" rx="4" fill="#30363d"/>
+<rect x="383.00" y="46" width="260.77" height="8" fill="#d7b16d"/>
+<circle cx="388" cy="74" r="4" fill="#d7b16d"/>
+<text x="397" y="78" fill="#e6edf3" font-size="11" font-weight="400" text-anchor="start">C#</text>
+<text x="528" y="78" fill="#9ba5b1" font-size="11" font-weight="400" text-anchor="end">82%</text>
+<rect x="643.77" y="46" width="56.23" height="8" fill="#a8b176"/>
+<circle cx="547" cy="74" r="4" fill="#a8b176"/>
+<text x="556" y="78" fill="#e6edf3" font-size="11" font-weight="400" text-anchor="start">Python</text>
+<text x="687" y="78" fill="#9ba5b1" font-size="11" font-weight="400" text-anchor="end">18%</text>
+<text x="383" y="149" fill="#9ba5b1" font-size="10" font-weight="400" text-anchor="start">Public non-fork repositories, by code bytes</text>
 </g>
 </svg>
